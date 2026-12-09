@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0013-roman-to-integer) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Math
 |  |
 | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0013-roman-to-integer) |
 | [0044-wildcard-matching](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0044-wildcard-matching) |
 | [0125-valid-palindrome](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0125-valid-palindrome) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -41,4 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0198-house-robber](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0198-house-robber) |
+## Sliding Window
+|  |
+| ------- |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 <!---LeetCode Topics End-->
