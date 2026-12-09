@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0044-wildcard-matching) |
+| [0198-house-robber](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0198-house-robber) |
 ## Greedy
 |  |
 | ------- |
@@ -36,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0044-wildcard-matching) |
+## Array
+|  |
+| ------- |
+| [0198-house-robber](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0198-house-robber) |
 <!---LeetCode Topics End-->
