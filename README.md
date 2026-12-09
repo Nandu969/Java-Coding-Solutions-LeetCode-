@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0013-roman-to-integer) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0224-basic-calculator) |
 ## String
 |  |
 | ------- |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0044-wildcard-matching) |
 | [0125-valid-palindrome](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0125-valid-palindrome) |
+| [0224-basic-calculator](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0224-basic-calculator) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Two Pointers
 |  |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0044-wildcard-matching) |
+| [0224-basic-calculator](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0224-basic-calculator) |
 ## Array
 |  |
 | ------- |
@@ -62,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0032-longest-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0224-basic-calculator) |
 ## Bracket Sequences
 |  |
 | ------- |
