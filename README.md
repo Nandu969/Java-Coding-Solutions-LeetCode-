@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0013-roman-to-integer) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0150-evaluate-reverse-polish-notation) |
 ## String
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0198-house-robber) |
 ## Sliding Window
 |  |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0032-longest-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Nandu969/Java-Coding-Solutions-LeetCode-/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Bracket Sequences
 |  |
 | ------- |
